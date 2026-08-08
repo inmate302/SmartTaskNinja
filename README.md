@@ -1,7 +1,7 @@
-# <insertar logo acá>
-# <insertar gif animado acá>
+# <img width="2600" height="729" alt="logo" src="https://github.com/user-attachments/assets/8390a22e-be8e-41ce-844d-f8920b86e99d" />
+<img width="720" height="405" alt="SmartTaskNinja" src="https://github.com/user-attachments/assets/45e0fe50-138d-4318-a68a-c071265e4113" />
 
-    ## SmartTask NINJA
+    # SmartTask NINJA
 
     Gestor de tareas para la linea de comandos.
     Permite crear tareas usando una descripcion y una id
@@ -41,7 +41,7 @@
     (dónde 3 establece la tarea como urgente). Posterior a crear esta primera tarea
     el programa nos presenta un menú con las siguientes opciones:
     
-    <insertar imagen de menú acá>
+    <img width="1280" height="720" alt="screen1" src="https://github.com/user-attachments/assets/c36e8aae-a34b-4c18-b20b-db552bf86322" />
     
     1) Agregar una nueva tarea con prioridad entre 1 y 3.
     2) Marcar una tarea como realizada usando su id.
@@ -59,7 +59,7 @@
     o clónalo a un directorio usando este comando:
     
     ```bash
-        git clone https://github.com/inmate302/SmartTaskNinja
+        git clone https://github.com/inmate302/SmartTaskNinja.git
     
     Una vez clonado o descargado el proyecto y con la librería Junit 5 en el directorio 'lib'
     desde el directorio raíz del proyecto debes compilar los tests y correrlos usando los siguientes comandos 
@@ -78,7 +78,7 @@
      de archivos, ir al directorio 'tests/services', haces click derecho en el archivo 'TaskManagerTest' y luego click
      en 'Run Tests'.
      
-     <insertar imagen aquí quizás>  
+     <img width="562" height="542" alt="screen2" src="https://github.com/user-attachments/assets/1a04ccce-a218-4c75-bc06-ff037b9696f3" />
     
     ## Estructura del proyecto
     
