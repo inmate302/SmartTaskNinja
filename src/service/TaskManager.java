@@ -150,7 +150,7 @@ public class TaskManager {
      */
     private void updateNextId() {
         int availableId = 1;
-        while (searc-hTaskById(availableId) != null) {
+        while (searchTaskById(availableId) != null) {
             availableId++;
         }
         nextId = availableId;
