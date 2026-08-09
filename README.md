@@ -32,7 +32,7 @@ javac -version
 En tu linea de comandos de preferencia ejecuta el siguiente comando:
     
 ```console
-java   -jar SmartTaskNinja.jar
+java -jar SmartTaskNinja.jar
 ```
 ## Instrucciones de uso
 
