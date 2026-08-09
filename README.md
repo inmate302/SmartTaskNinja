@@ -19,7 +19,7 @@ de usuario.
     
 ## Instalación
 
-- Descarga el archivo .jar disponible en releases.
+- Descarga el archivo .jar disponible en [releases](https://github.com/inmate302/SmartTaskNinja/releases).
 - Abre una terminal dentro de la carpeta del proyecto.
 - Verifica si dispones de Java ejecutando los comandos:
  
