@@ -4,12 +4,12 @@
 # SmartTask NINJA 🥷
 Gestor de tareas para la linea de comandos.
 Permite crear tareas usando una descripcion y una id
-y asi poder marcarlas como completadas y/o eliminarlas.
+y así poder marcarlas como completadas y/o eliminarlas.
 
 El foco de este proyecto fue hacer uso de los principios de
-Programacion Orientada a Objetos tales como encapsulamiento,
+Programación Orientada a Objetos tales como encapsulamiento,
 polimorfismo y herencia con el fin de crear un programa
-facil de mantener, facil de usar y con una buena experiencia 
+fácil de mantener, fácil de usar y con una buena experiencia 
 de usuario.
     
 ## Requisitos
@@ -103,11 +103,11 @@ SmartTaskNinja
 ``` 
 ## Pensamientos y consideraciones posteriores
     
-Este proyecto nos permitió poner en práctica conceptos de POO, su diseño e intención fueron en pos de hacerlo lo más modular posible y respetar el principio de responsabilidad única. Se toma la interfaz y se crea clase la clase Task que provee los atributos y los métodos para obtener y establecer dichos atributos, mientras sus clases hija NormalTask y UrgentTask entregan la cadena de texto correspondiente para indicar el tipo de tarea que son. La clase de gestor TaskManager proveelos  métodos para crear, buscar, marcar como completada y eliminar las tareas en arreglos o listas para posteriormente se impresos en pantalla en la clase Climenu que construye el menú y las interacciones con el usuario.
+Este proyecto nos permitió poner en práctica conceptos de POO, su diseño e intención fueron en pos de hacerlo lo más modular posible y respetar el principio de responsabilidad única. Se toma la interfaz y se crea clase la clase Task que provee los atributos y los métodos para obtener y establecer dichos atributos, mientras sus clases hija NormalTask y UrgentTask entregan la cadena de texto correspondiente para indicar el tipo de tarea que son. La clase de gestor TaskManager provee los métodos para crear, buscar, marcar como completada y eliminar las tareas en arreglos o listas para posteriormente se impresos en pantalla en la clase Climenu que construye el menú y las interacciones con el usuario.
     
-Para evolucionar este proyecto en el futuro, se podría utilizar una librería como TamboUI o TUI4j para enriquecer la experiencia de usuario con una interfaz que actualice el estado en pantalla en tiempo real, uso de estilos y animaciones. Podría crearse una animación en el logo para darle la bienvenida al usuario en un primer uso, o quizás dado el caracter de "Ninja" de la app, crear un resplandor en la terminal cada vez que se marca una tarea como completada. Estas adiciones por supuesto no darían ninguna funcionalidad al programa, pero si le darían más carácter y mejorarían la experiencia del usuario.
+Para evolucionar este proyecto en el futuro, se podría utilizar una librería como TamboUI o TUI4j para enriquecer la experiencia de usuario con una interfaz que actualice el estado en pantalla en tiempo real, con uso de estilos y animaciones. Podría crearse una animación en el logo para darle la bienvenida al usuario en un primer uso, o quizás dado el caracter de "Ninja" de la app, crear un resplandor en la terminal cada vez que se marca una tarea como completada. Estas adiciones por supuesto no darían ninguna funcionalidad al programa, pero si le darían más carácter y mejorarían la experiencia del usuario.
     
-Ahora en términos de funcionalidad si podríamos agregar tal vez un "modo mini", el cuál a diferencia del modo actual que es más interactivo este modo podría requerir de un parámetro. por ejemplo "-m", de manera que el programa se inicie e imprima inmediatamente sólo las tareas pendientes de manera reducida y utlizando menos espacio en pantalla. De esta manera el usuario podría incluir la ejecución de este programa con ese parametro en su archivo de configuración como .bashrc junto con neofetch o algún programa similar y tener la información impresa en pantalla cada vez que abra una terminal. Debemos de considerar que estas aplicaciones son atractivas para aquellas personas que vivimos en la terminal.
+Ahora en términos de funcionalidad podríamos agregar tal vez un "modo mini", el cuál a diferencia del modo actual que es más interactivo este modo podría requerir de un parámetro. por ejemplo "-m", de manera que el programa se inicie e imprima inmediatamente sólo las tareas pendientes de manera reducida y utlizando menos espacio en pantalla. De esta manera el usuario podría incluir la ejecución de este programa con ese parametro en su archivo de configuración como .bashrc junto con neofetch o algún programa similar y tener la información impresa en pantalla cada vez que abra una terminal. Debemos de considerar que estas aplicaciones son atractivas para aquellas personas que vivimos en la terminal.
     
 ## Dato curioso no solicitado
 
