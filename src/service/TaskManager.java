@@ -143,20 +143,14 @@ public class TaskManager {
         }
         return false;
     }
-    /**
-     * Informa cuantas tareas existen.
-     * @return cantidad de tareas guardadas.
-     */
-    /*public int taskCount() {
-        return tasks.size();
-    }
+
     /**
      * Incrementa la variable availableId hasta que encuentra una id
      * no existente y la asigna a nextId
      */
     private void updateNextId() {
         int availableId = 1;
-        while (searchTaskById(availableId) != null) {
+        while (searc-hTaskById(availableId) != null) {
             availableId++;
         }
         nextId = availableId;
