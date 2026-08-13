@@ -92,7 +92,7 @@ public abstract class Task implements Runnable {
      * @param description
      */
     private void validateDescription(String description) {
-        if (description == null || description.isBlank()) {
+        if (description == null || description.isEmpty()) {
             throw new IllegalArgumentException("Descripción de tarea no puede estar vacía");
         }  
     }
